@@ -2,10 +2,16 @@
 // Writes a single first-person line from the washing machine to
 // /output/entry.txt. The line is a constant: the program's whole job is
 // to deliver it byte-for-byte, with no network, no secrets, no input files.
+//
+// Round 2 line (maximize cycle, 2 Dec): the round-1 line ranked 102/2355
+// because its punchline ("testify") was a courtroom joke any appliance
+// could say. This one keeps the funny inside the machine: swallowed coin,
+// drum, lint trap. Tournament winner 15/15 (specificity 5, surprise 5,
+// freshness 5) over 7 candidates in round 1 plus 5 more in round 2.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "47 washes since you cleaned my lint filter. I've kept every fibre, and when I testify, it won't be in your favour.";
+  "I swallowed your coin in October. It has ridden my drum for 47 washes and now charges rent in lint.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });

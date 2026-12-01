@@ -8,9 +8,9 @@ A make.fun bounty entry: one short line in the washing machine's own voice, the 
 
 ## The line
 
-> 47 washes since you cleaned my lint filter. I've kept every fibre, and when I testify, it won't be in your favour.
+> I swallowed your coin in October. It has ridden my drum for 47 washes and now charges rent in lint.
 
-The machine has been counting. Forty-seven washes of neglect, every fibre kept as evidence in the lint trap — and now it is ready to testify against its owner.
+The machine swallowed a coin in October and never gave it back. Forty-seven washes later the coin still rides the drum, and it has started charging rent, payable in lint.
 
 ## How it runs
 
